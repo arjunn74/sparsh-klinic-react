@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-cream: #faf8f5;
+  --color-cream-dark: #f2ede5;
+  --color-sand: #e7e1d8;
+  --color-ink: #17222b;
+  --color-ink-muted: #52606d;
+  --color-terracotta: #c46d3b;
+  --color-terracotta-dark: #a8582c;
+  --color-terracotta-soft: #fdf3ec;
+  --color-petrol: #144d5c;
+  --color-petrol-dark: #0e3844;
+  --color-petrol-soft: #edf5f7;
+  --color-midnight: #101c24;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.editorial-shadow {
+  box-shadow: 0 18px 45px -24px rgba(16, 28, 36, 0.22);
+}
+
+.card-hover {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px -20px rgba(16, 28, 36, 0.22);
+  border-color: #d7cec0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 220ms ease both;
+}

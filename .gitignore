@@ -1,0 +1,30 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.local
+*.tsbuildinfo
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+
+# Original scraped website mirror & third-party ad/CDN captures
+ad.doubleclick.net/
+ajax.googleapis.com/
+cdnjs.cloudflare.com/
+connect.facebook.net/
+fonts.gstatic.com/
+googleads.g.doubleclick.net/
+i.ytimg.com/
+jnn-pa.googleapis.com/
+maxcdn.bootstrapcdn.com/
+sparshhairtransplantindia.co.in/
+static.doubleclick.net/
+www.google-analytics.com/
+www.google.co.in/
+www.google.com/
+www.googleadservices.com/
+www.googletagmanager.com/
+www.gstatic.com/
+www.youtube.com/
+yt3.ggpht.com/
